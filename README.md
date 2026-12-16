@@ -19,7 +19,7 @@ FoodPredict is an interactive machine-learning dashboard that estimates food del
 ## Highlights
 
 - Compare Ridge, Random Forest, Extra Trees, Histogram Gradient Boosting, Voting, and Stacking models.
-- Review MAE, RMSE, and R² on the same held-out test data.
+- Review MAE, RMSE, and R² on the same held-out test data .
 - Explore actual-versus-predicted results and the model leaderboard.
 - Estimate delivery time from order details and export a fitted model.
 - Upload another CSV and choose a numeric target column.
